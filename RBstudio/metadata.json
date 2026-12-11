@@ -1,0 +1,6 @@
+{
+  "name": "RB Studio — Urban Style",
+  "description": "Catálogo urbano de RB Studio: camisetas, camisas, bermudas, ropa interior y calzado para hombre y niño con pedidos directos por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
