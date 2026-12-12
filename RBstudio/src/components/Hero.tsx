@@ -29,7 +29,7 @@ export function Hero() {
             </div>
 
             <h1 className="max-w-xl font-display text-[clamp(2.25rem,4vw,3.75rem)] font-bold leading-[1.08] tracking-tight text-[#F5F2EB] [text-wrap:balance]">
-              Silueta urbana con acabado de vitrina.
+                Viste Diferente.
             </h1>
 
             <p className="max-w-lg text-base leading-relaxed text-[#B8B3A8]">
