@@ -68,10 +68,7 @@ export function Hero() {
               <p className="text-xs text-[#8E897E]">Calzado</p>
               <p className="mt-1 text-sm font-semibold text-[#F5F2EB]">Chanclas RB</p>
             </div>
-            <div>
-              <p className="text-xs text-[#8E897E]">Atención directa</p>
-              <p className="mt-1 text-sm font-semibold text-[#F5F2EB]">WhatsApp +57</p>
-            </div>
+
           </div>
         </motion.div>
 
