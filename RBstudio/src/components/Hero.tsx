@@ -85,7 +85,7 @@ export function Hero() {
           <div className="relative h-full min-h-[380px] overflow-hidden rounded-xl border border-[#C8A24A]/30 bg-[#14120F] sm:min-h-[480px]">
             {!heroImgError ? (
               <img
-                src="/assets/camisetas/c1.png"
+                src="/assets/aistudio/banner.jpeg"
                 alt="Exhibición principal RB Studio Urban Style con camisetas oversize blancas y logo iluminado"
                 referrerPolicy="no-referrer"
                 onError={() => setHeroImgError(true)}
