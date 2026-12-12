@@ -104,12 +104,7 @@ export function Hero() {
               aria-hidden="true"
             />
             <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5">
-              <div>
-                <p className="text-xs font-medium text-[#DFBE78]">En vitrina</p>
-                <p className="mt-0.5 text-sm font-semibold text-[#F5F2EB]">
-                  Camiseta Oversize Air Mail 23
-                </p>
-              </div>
+              <div></div>
               <a
                 href={buildCatalogUrl()}
                 className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap text-xs font-semibold text-[#F5F2EB] underline underline-offset-4 transition-all hover:text-[#DFBE78] active:scale-95"
