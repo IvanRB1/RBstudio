@@ -656,7 +656,7 @@ export const PRODUCTS: Product[] = [
     subcategory: 'Bermudas',
     price: 0,
     sizes: ['28', '30', '32', '34'],
-    image: '/assets/nino/b2.jfif',
+    image: '/assets/nino/b2.jpeg',
     visualType: 'bermuda-cargo',
   },
   {
@@ -667,7 +667,7 @@ export const PRODUCTS: Product[] = [
     subcategory: 'Bermudas',
     price: 0,
     sizes: ['28', '30', '32', '34'],
-    image: '/assets/nino/b3.jfif',
+    image: '/assets/nino/b3.jpeg',
     visualType: 'bermuda-cargo',
   },
 
