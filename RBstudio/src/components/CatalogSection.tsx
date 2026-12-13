@@ -226,7 +226,7 @@ export function CatalogSection({
           {/* Controles de selección de categoría */}
           <div className="flex flex-wrap items-center gap-3">
             <div
-              className="inline-flex items-center gap-1 rounded-lg border border-white/10 bg-[#121215] p-1"
+              className="overflow-x-auto inline-flex items-center gap-1 rounded-lg border border-white/10 bg-[#121215] p-1"
               role="tablist"
               aria-label="Seleccionar categoría del catálogo"
             >
