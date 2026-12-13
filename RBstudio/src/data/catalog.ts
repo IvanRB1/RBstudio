@@ -733,6 +733,64 @@ export const PRODUCTS: Product[] = [
 
 
 
+  // Accesorios-gorras
+
+  {
+    id: 'gorra-1',
+    name: 'gorra-1',
+    category: 'Accesorios',
+    categoryId: 'accesorios',
+    subcategory: 'Gorras',
+    price: 45000,
+    sizes: ['Bunny', 'Adidas', 'Nike'],
+    image: '/assets/gorras/g1.jpeg',
+    visualType: 'underwear-pack',
+  },
+  {
+    id: 'gorra-1',
+    name: 'gorra-1',
+    category: 'Accesorios',
+    categoryId: 'accesorios',
+    subcategory: 'Gorras',
+    price: 45000,
+    sizes: ['Bunny', 'Adidas', 'Nike'],
+    image: '/assets/gorras/g2.jpeg',
+    visualType: 'underwear-pack',
+  },
+  {
+    id: 'gorra-1',
+    name: 'gorra-1',
+    category: 'Accesorios',
+    categoryId: 'accesorios',
+    subcategory: 'Gorras',
+    price: 45000,
+    sizes: ['Bunny', 'Adidas', 'Nike'],
+    image: '/assets/gorras/g3.jpeg',
+    visualType: 'underwear-pack',
+  },
+  {
+    id: 'gorra-1',
+    name: 'gorra-1',
+    category: 'Accesorios',
+    categoryId: 'accesorios',
+    subcategory: 'Gorras',
+    price: 45000,
+    sizes: ['Bunny', 'Adidas', 'Nike'],
+    image: '/assets/gorras/g4.jpeg',
+    visualType: 'underwear-pack',
+  },
+  {
+    id: 'gorra-1',
+    name: 'gorra-1',
+    category: 'Accesorios',
+    categoryId: 'accesorios',
+    subcategory: 'Gorras',
+    price: 45000,
+    sizes: ['Bunny', 'Adidas', 'Nike'],
+    image: '/assets/gorras/g5.jpeg',
+    visualType: 'underwear-pack',
+  },
+
 ];
 
 
