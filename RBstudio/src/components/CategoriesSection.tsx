@@ -8,7 +8,7 @@ import {
 
 export function CategoriesSection() {
   const activeBlocks = CATEGORIES.filter(
-    (c): c is typeof c & { id: 'hombre' | 'nino' | 'calzado' } => !c.comingSoon
+    (c): c is typeof c & { id: 'hombre' | 'nino' | 'calzado' | 'mujer' | 'accesorios' | 'interior'} => !c.comingSoon
   );
   const upcomingBlocks = CATEGORIES.filter((c) => c.comingSoon);
 

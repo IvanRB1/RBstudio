@@ -11,7 +11,7 @@ import {
 } from '../data/catalog';
 import { GarmentVisual } from './GarmentVisual';
 
-export type ActiveCategoryKey = 'hombre' | 'nino' | 'calzado';
+export type ActiveCategoryKey = 'hombre' | 'nino' | 'calzado' | 'mujer' | 'accesorios' | 'interior';
 
 interface CatalogSectionProps {
   initialCategory: ActiveCategoryKey | null;
@@ -190,6 +190,9 @@ export function CatalogSection({
     { id: 'hombre', label: 'Hombre' },
     { id: 'nino', label: 'Niño' },
     { id: 'calzado', label: 'Calzado' },
+    { id: 'mujer', label: 'Mujer' },
+    { id: 'accesorios', label: 'Accesorios' },
+    { id: 'interior', label: 'Ropa Interior' },
   ];
 
   return (

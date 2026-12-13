@@ -11,13 +11,14 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { SubCategory } from './data/catalog';
 
-const VALID_CATEGORIES: ActiveCategoryKey[] = ['hombre', 'nino', 'calzado'];
+const VALID_CATEGORIES: ActiveCategoryKey[] = ['hombre', 'nino', 'calzado' , 'mujer', 'accesorios', 'interior'];
 const VALID_SUBCATEGORIES: SubCategory[] = [
   'Camisetas',
   'Camisas',
+  'Camisillas',
   'Bermudas',
-  'Ropa interior',
   'Chanclas',
+  'Gorras'
 ];
 
 function parseCatalogRoute(): {

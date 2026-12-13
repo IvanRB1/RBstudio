@@ -29,7 +29,7 @@ export function Hero() {
             </div>
 
             <h1 className="max-w-xl font-display text-[clamp(2.25rem,4vw,3.75rem)] font-bold leading-[1.08] tracking-tight text-[#F5F2EB] [text-wrap:balance]">
-              Silueta urbana con acabado de vitrina.
+              Viste Diferente.
             </h1>
 
             <p className="max-w-lg text-base leading-relaxed text-[#B8B3A8]">
@@ -68,10 +68,7 @@ export function Hero() {
               <p className="text-xs text-[#8E897E]">Calzado</p>
               <p className="mt-1 text-sm font-semibold text-[#F5F2EB]">Chanclas RB</p>
             </div>
-            <div>
-              <p className="text-xs text-[#8E897E]">Atención directa</p>
-              <p className="mt-1 text-sm font-semibold text-[#F5F2EB]">WhatsApp +57</p>
-            </div>
+
           </div>
         </motion.div>
 
@@ -85,7 +82,7 @@ export function Hero() {
           <div className="relative h-full min-h-[380px] overflow-hidden rounded-xl border border-[#C8A24A]/30 bg-[#14120F] sm:min-h-[480px]">
             {!heroImgError ? (
               <img
-                src="/assets/aistudio/n1_2e7ab392.png"
+                src="/assets/aistudio/banner.jpeg"
                 alt="Exhibición principal RB Studio Urban Style con camisetas oversize blancas y logo iluminado"
                 referrerPolicy="no-referrer"
                 onError={() => setHeroImgError(true)}
@@ -105,10 +102,7 @@ export function Hero() {
             />
             <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5">
               <div>
-                <p className="text-xs font-medium text-[#DFBE78]">En vitrina</p>
-                <p className="mt-0.5 text-sm font-semibold text-[#F5F2EB]">
-                  Camiseta Oversize Air Mail 23
-                </p>
+
               </div>
               <a
                 href={buildCatalogUrl()}

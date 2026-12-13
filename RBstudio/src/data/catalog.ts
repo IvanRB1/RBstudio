@@ -1,11 +1,14 @@
-export type MainCategoryId = 'hombre' | 'nino' | 'calzado' | 'mujer' | 'accesorios';
+export type MainCategoryId = 'hombre' | 'nino' | 'calzado' | 'mujer' | 'accesorios' | 'interior';
 
 export type SubCategory =
   | 'Camisetas'
   | 'Camisas'
   | 'Bermudas'
-  | 'Ropa interior'
-  | 'Chanclas';
+  | 'Camisillas'
+  | 'Chanclas'
+  | 'Gorras'
+  | 'Hombre'
+  | 'Medias';
 
 export type GarmentVisualType =
   | 'tee-airmail'
@@ -28,8 +31,8 @@ export interface CategoryBlock {
 export interface Product {
   id: string;
   name: string;
-  category: 'Hombre' | 'Niño' | 'Calzado';
-  categoryId: 'hombre' | 'nino' | 'calzado';
+  category: 'Hombre' | 'Niño' | 'Calzado' | 'Mujer' | 'Accesorios' | 'Ropa Interior';
+  categoryId: 'hombre' | 'nino' | 'calzado' | 'mujer' | 'accesorios' | 'interior';
   subcategory: SubCategory;
   price: number;
   sizes: string[];
@@ -62,7 +65,7 @@ export function formatPriceCOP(value: number): string {
 }
 
 export function buildCatalogUrl(
-  category?: 'hombre' | 'nino' | 'calzado',
+  category?: 'hombre' | 'nino' | 'calzado' | 'mujer' | 'accesorios' | 'interior',
   subcategory?: SubCategory
 ): string {
   const params = new URLSearchParams();
@@ -81,7 +84,7 @@ export const CATEGORIES: CategoryBlock[] = [
     id: 'hombre',
     name: 'Hombre',
     comingSoon: false,
-    subcategories: ['Camisetas', 'Camisas', 'Bermudas', 'Ropa interior'],
+    subcategories: ['Camisetas', 'Camisas', 'Bermudas','Camisillas'],
     summary: 'Siluetas oversize, sastrería urbana y esenciales diarios en algodón pesado.',
   },
   {
@@ -101,134 +104,635 @@ export const CATEGORIES: CategoryBlock[] = [
   {
     id: 'mujer',
     name: 'Mujer',
-    comingSoon: true,
-    subcategories: [],
+    comingSoon: false,
+    subcategories: ['Camisetas','Bermudas'],
     summary: 'Cápsula femenina en desarrollo.',
   },
   {
     id: 'accesorios',
     name: 'Accesorios',
-    comingSoon: true,
-    subcategories: [],
+    comingSoon: false,
+    subcategories: ['Gorras'],
+    summary: 'Gorras, medias y marroquinería urbana en camino.',
+  },
+  {
+    id: 'interior',
+    name: 'Ropa Interior',
+    comingSoon: false,
+    subcategories: ['Hombre', 'Medias'],
     summary: 'Gorras, medias y marroquinería urbana en camino.',
   },
 ];
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 export const PRODUCTS: Product[] = [
+
+
+  // Hombre-camisetas
   {
-    id: 'camisa-hombre-jordan',
+    id: 'camiseta-1',
     name: 'Camiseta Oversize Air Jordan',
     category: 'Hombre',
     categoryId: 'hombre',
     subcategory: 'Camisetas',
-    price: 95000,
-    sizes: ['S', 'M', 'L', 'XL'],
+    price: 90000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
     image: '/assets/camisetas/c1.png',
     visualType: 'tee-airmail',
     editionNote: 'Edición destacada',
   },
   {
-    id: 'camisa-',
-    name: 'Camisa tipo polo',
+    id: 'camiseta-2',
+    name: 'Camiseta Oversize Air Jordan',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 90000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c2.png',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+  {
+    id: 'camiseta-3',
+    name: 'Sueter tela fria 1',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 70000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c3.png',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+  {
+    id: 'camiseta-4',
+    name: 'Sueter tela fria 2',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 70000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c4.png',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+  {
+    id: 'camiseta-5',
+    name: 'Sueter tela fria 3',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 70000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c5.png',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+  {
+    id: 'camiseta-6',
+    name: 'Sueter tela fria 4',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 70000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c6.png',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+  {
+    id: 'camiseta-7',
+    name: 'Sueter tela fria 5',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 70000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c7.png',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+  {
+    id: 'camiseta-8',
+    name: 'Sueter tela fria 6',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 70000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c8.png',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+  {
+    id: 'camiseta-9',
+    name: 'Sueter tela pesada 1',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 90000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c9.png',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+  {
+    id: 'camiseta-10',
+    name: 'Sueter tela pesada 2',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 90000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c10.jpeg',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+  {
+    id: 'camiseta-11',
+    name: 'Sueter tela pesada 3',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 90000,
+    sizes: [ 'S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c11.jpeg',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+
+  {
+    id: 'camiseta-14',
+    name: 'Oversize Hugo',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisetas',
+    price: 90000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisetas/c14.png',
+    visualType: 'tee-airmail',
+    editionNote: 'Edición destacada',
+  },
+
+  // Hombre-camisas
+  // falta -7 -18
+  {
+    id: 'camisa-1',
+    name: 'Camisa tipo polo - tela fria',
     category: 'Hombre',
     categoryId: 'hombre',
     subcategory: 'Camisas',
-    price: 135000,
+    price: 115000,
     sizes: ['S', 'M', 'L', 'XL'],
     image: '/assets/camisas/c1.png',
     visualType: 'shirt-cuban',
   },
   {
-    id: 'camiseta-negra',
-    name: 'Camiseta Oversize Negra',
-    category: 'Hombre',        
-    categoryId: 'hombre',    
-    subcategory: 'Camisetas', 
-    price: 85000,             
+    id: 'camisa-2',
+    name: 'Camisa tipo polo - tela fria 2',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 115000,
     sizes: ['S', 'M', 'L', 'XL'],
-    image: '/assets/camisetas/c12.jpeg', 
-    visualType: 'tee-airmail',
-    editionNote: 'Nuevo',     
+    image: '/assets/camisas/c2.png',
+    visualType: 'shirt-cuban',
   },
   {
+    id: 'camisa-3',
+    name: 'Camisa tipo polo - tela fria 3',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 115000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c3.png',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-4',
+    name: 'Camisa - tela fria',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 115000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c4.png',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-5',
+    name: 'Camisa tipo polo - textura',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 75000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c5.png',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-6',
+    name: 'Camisa tipo polo - puma',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 95000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c6.png',
+    visualType: 'shirt-cuban',
+  },
+
+
+  {
+    id: 'camisa-8',
+    name: 'Camisa tipo polo - tela fria',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 115000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c8.jpeg',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-10',
+    name: 'Camisa clasica',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 80000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c10.jpeg',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-11',
+    name: 'Camisa clasica',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 80000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c11.jpeg',
+    visualType: 'shirt-cuban',
+  },
+
+  {
+    id: 'camisa-13',
+    name: 'Camisa - textura',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 80000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c13.jpeg',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-14',
+    name: 'Camisa - textura',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 80000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c14.jpeg',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-15',
+    name: 'Camisa tipo polo - textura',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 75000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c15.jpeg',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-16',
+    name: 'Camisa - textura',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 80000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c16.jpeg',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-21',
+    name: 'Camisa Clasica',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 80000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c21.jpeg',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-22',
+    name: 'Camisa tipo polo - tela fria',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 115000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c22.png',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-23',
+    name: 'Camisa tipo polo - tela fria',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 115000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c23.png',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-24',
+    name: 'Camisa - textura',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 80000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c24.png',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-25',
+    name: 'Camisa tipo polo - textura',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 75000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c25.png',
+    visualType: 'shirt-cuban',
+  },
+  {
+    id: 'camisa-27',
+    name: 'Camisa tipo polo - tela fria',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 75000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c27.jpeg',
+    visualType: 'shirt-cuban',
+  },
+
+
+
+
+  // Hombre-camisillas
+  // Hombre-bermudas
+  {
     id: 'bermuda-b1',
-    name: 'modelo 1',
+    name: 'Carga 1',
     category: 'Hombre',
     categoryId: 'hombre',
     subcategory: 'Bermudas',
-    price: 120000,
+    price: 80000,
     sizes: ['28', '30', '32', '34'],
-    image: '/assets/bermudas/b1.jfif', 
+    image: '/assets/bermudas/b1.jfif',
     visualType: 'bermuda-cargo',
   },
   {
-    id: 'interior-i1',
-    name: 'Paquete Bóxer x3',
+    id: 'bermuda-b4',
+    name: 'Lisa 1',
     category: 'Hombre',
     categoryId: 'hombre',
-    subcategory: 'Ropa interior',
-    price: 78000,
-    sizes: ['S', 'M', 'L', 'XL'],
-    image: '/assets/interior/i1.jpeg', 
-    visualType: 'underwear-pack',
+    subcategory: 'Bermudas',
+    price: 75000,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/bermudas/b4.jfif',
+    visualType: 'bermuda-cargo',
+  },
+  {
+    id: 'bermuda-b5',
+    name: 'Lisa 2',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Bermudas',
+    price: 75000,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/bermudas/b5.jfif',
+    visualType: 'bermuda-cargo',
+  },
+  {
+    id: 'bermuda-b6',
+    name: 'Lisa 3',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Bermudas',
+    price: 75000,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/bermudas/b6.jfif',
+    visualType: 'bermuda-cargo',
+  },
+  {
+    id: 'bermuda-b7',
+    name: 'Lisa 4',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Bermudas',
+    price: 75000,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/bermudas/b7.jfif',
+    visualType: 'bermuda-cargo',
+  },
+  {
+    id: 'bermuda-b8',
+    name: 'carga 2',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Bermudas',
+    price: 80000,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/bermudas/b8.jfif',
+    visualType: 'bermuda-cargo',
+  },
+  {
+    id: 'bermuda-b9',
+    name: 'Lisa 5',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Bermudas',
+    price: 75000,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/bermudas/b9.jfif',
+    visualType: 'bermuda-cargo',
+  },
+  {
+    id: 'bermuda-b10',
+    name: 'carga 3',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Bermudas',
+    price: 80000,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/bermudas/b10.jfif',
+    visualType: 'bermuda-cargo',
+  },
+  {
+    id: 'bermuda-b11',
+    name: 'carga 4',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Bermudas',
+    price: 80000,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/bermudas/b11.jfif',
+    visualType: 'bermuda-cargo',
+  },
+  {
+    id: 'bermuda-b12',
+    name: 'Lisa 6',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Bermudas',
+    price: 75000,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/bermudas/b12.jfif',
+    visualType: 'bermuda-cargo',
   },
 
 
-
-
-
+  // niño-camisas
   
+  // niño-camisetas
   {
     id: 'camisa-nino-1',
     name: 'Camiseta Junior Graphic RB',
     category: 'Niño',
     categoryId: 'nino',
     subcategory: 'Camisetas',
-    price: 65000,
+    price: 0,
     sizes: ['6', '8', '10', '12'],
-    image: '/assets/nino/c1.jpeg', 
+    image: '/assets/nino/c1.jpeg',
     visualType: 'kids-tee',
   },
 
+  // niño-bermudas
   {
     id: 'bermuda-nino-1',
     name: 'Bermuda Junior French Terry',
     category: 'Niño',
     categoryId: 'nino',
     subcategory: 'Bermudas',
-    price: 72000,
+    price: 0,
     sizes: ['6', '8', '10', '12'],
-    image: '/assets/nino/b1.jpeg', 
+    image: '/assets/nino/b1.jpeg',
     visualType: 'kids-bermuda',
   },
+  {
+    id: 'bermuda-b2',
+    name: 'modelo 1',
+    category: 'Niño',
+    categoryId: 'nino',
+    subcategory: 'Bermudas',
+    price: 0,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/nino/b2.jfif',
+    visualType: 'bermuda-cargo',
+  },
+  {
+    id: 'bermuda-b3',
+    name: 'modelo 1',
+    category: 'Niño',
+    categoryId: 'nino',
+    subcategory: 'Bermudas',
+    price: 0,
+    sizes: ['28', '30', '32', '34'],
+    image: '/assets/nino/b3.jfif',
+    visualType: 'bermuda-cargo',
+  },
+
+
   
-  
-  
-  
+
+
+
+
+
+  // Calzado-chanclas
+
   {
     id: 'chanclas-azules',
-    name: 'Chanclas Azules',
+    name: 'Chanclas tipo slide',
     category: 'Calzado',
     categoryId: 'calzado',
     subcategory: 'Chanclas',
-    price: 75000,
-    sizes: ['38', '40', '42', '44'],
-    image: '/assets/chanclas/Azules.jfif',
+    price: 65000,
+    sizes: ['44 Azul', '35 Negra'],
+    image: '/assets/chanclas/Azules.jpeg',
     visualType: 'slide-sandal',
     editionNote: 'Nuevo ingreso',
   },
     {
     id: 'chanclas-negras',
-    name: 'Chanclas negras',
+    name: 'Chanclas acolchadas',
     category: 'Calzado',
     categoryId: 'calzado',
     subcategory: 'Chanclas',
-    price: 75000,
-    sizes: ['38', '40', '42', '44'],
-    image: '/assets/chanclas/Negras.jfif',
+    price: 70000,
+    sizes: ['35 Negra', '39 Negra'],
+    image: '/assets/chanclas/Negras.jpeg',
     visualType: 'slide-sandal',
     editionNote: 'Nuevo ingreso',
   },
+
+
+  // Ropa Interior
+
+  {
+    id: 'interior-1',
+    name: 'Bóxer c/u',
+    category: 'Ropa Interior',
+    categoryId: 'interior',
+    subcategory: 'Hombre',
+    price: 20000,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/interior/i1.jpeg',
+    visualType: 'underwear-pack',
+  },
+  {
+    id: 'interior-2',
+    name: 'Medias',
+    category: 'Ropa Interior',
+    categoryId: 'interior',
+    subcategory: 'Medias',
+    price: 5000,
+    sizes: ['Bunny', 'Adidas', 'Nike'],
+    image: '/assets/interior/m1.jpeg',
+    visualType: 'underwear-pack',
+  },
+
+
+
 ];
 
 
