@@ -4,6 +4,7 @@
  */
 
 import { MotionConfig } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import { CategoriesSection } from './components/CategoriesSection';
 import { ActiveCategoryKey, CatalogSection } from './components/CatalogSection';
 import { Footer } from './components/Footer';
@@ -49,6 +50,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
+      <Analytics />
       <div className="min-h-screen bg-[#0A0A0B] text-[#F5F2EB]">
         <Header isCatalogPage={isCatalogPage} />
         <main>
