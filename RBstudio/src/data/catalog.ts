@@ -947,6 +947,28 @@ export const PRODUCTS: Product[] = [
     image: '/assets/nino/b4.jpeg',
     visualType: 'bermuda-cargo',
   },
+  {
+    id: 'bermuda-nino-5',
+    name: 'Lisa 3',
+    category: 'Niño',
+    categoryId: 'nino',
+    subcategory: 'Bermudas',
+    price: 0,
+    sizes: ['6', '8', '10'],
+    image: '/assets/nino/b5.jpeg',
+    visualType: 'bermuda-cargo',
+  },
+  {
+    id: 'bermuda-nino-6',
+    name: 'Lisa 4',
+    category: 'Niño',
+    categoryId: 'nino',
+    subcategory: 'Bermudas',
+    price: 0,
+    sizes: ['6', '8', '10'],
+    image: '/assets/nino/b6.jpeg',
+    visualType: 'bermuda-cargo',
+  },
 
   // mujer-bermudas
   {
@@ -1116,7 +1138,7 @@ export const PRODUCTS: Product[] = [
     visualType: 'underwear-pack',
   },
   {
-    id: 'gorra-1',
+    id: 'gorra-2',
     name: 'gorra 2',
     category: 'Accesorios',
     categoryId: 'accesorios',
@@ -1127,7 +1149,7 @@ export const PRODUCTS: Product[] = [
     visualType: 'underwear-pack',
   },
   {
-    id: 'gorra-1',
+    id: 'gorra-3',
     name: 'gorra 3',
     category: 'Accesorios',
     categoryId: 'accesorios',
@@ -1138,7 +1160,7 @@ export const PRODUCTS: Product[] = [
     visualType: 'underwear-pack',
   },
   {
-    id: 'gorra-1',
+    id: 'gorra-4',
     name: 'gorra 4',
     category: 'Accesorios',
     categoryId: 'accesorios',
@@ -1149,7 +1171,7 @@ export const PRODUCTS: Product[] = [
     visualType: 'underwear-pack',
   },
   {
-    id: 'gorra-1',
+    id: 'gorra-5',
     name: 'gorra 5',
     category: 'Accesorios',
     categoryId: 'accesorios',
@@ -1157,6 +1179,28 @@ export const PRODUCTS: Product[] = [
     price: 0,
     sizes: ['Unica'],
     image: '/assets/gorras/g5.jpeg',
+    visualType: 'underwear-pack',
+  },
+  {
+    id: 'gorra-6',
+    name: 'gorra 5',
+    category: 'Accesorios',
+    categoryId: 'accesorios',
+    subcategory: 'Gorras',
+    price: 0,
+    sizes: ['Unica'],
+    image: '/assets/gorras/g6.jpeg',
+    visualType: 'underwear-pack',
+  },
+  {
+    id: 'gorra-7',
+    name: 'gorra 5',
+    category: 'Accesorios',
+    categoryId: 'accesorios',
+    subcategory: 'Gorras',
+    price: 0,
+    sizes: ['Unica'],
+    image: '/assets/gorras/g7.jpeg',
     visualType: 'underwear-pack',
   },
 
