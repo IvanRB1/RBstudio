@@ -448,8 +448,56 @@ export const PRODUCTS: Product[] = [
   // Hombre-camisas
   // falta -7 -18
   {
+    id: 'camisa-33',
+    name: 'Jordan tipo polo',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 0,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c33.jpeg',
+    visualType: 'shirt-cuban',
+    editionNote: 'Nuevo - Edición destacada'
+  },
+  {
+    id: 'camisa-34',
+    name: 'Jordan tipo polo 2',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 0,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c34.jpeg',
+    visualType: 'shirt-cuban',
+    editionNote: 'Nuevo - Edición destacada'
+  },
+  {
+    id: 'camisa-35',
+    name: 'Camisa hugo polo',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 0,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c35.jpeg',
+    visualType: 'shirt-cuban',
+    editionNote: 'Nuevo - Edición destacada'
+  },
+  {
+    id: 'camisa-36',
+    name: 'Camisa polo - tela fria 1',
+    category: 'Hombre',
+    categoryId: 'hombre',
+    subcategory: 'Camisas',
+    price: 0,
+    sizes: ['S', 'M', 'L', 'XL'],
+    image: '/assets/camisas/c36.jpeg',
+    visualType: 'shirt-cuban',
+    editionNote: 'Nuevo - Edición destacada'
+  },
+  {
     id: 'camisa-1',
-    name: 'Camisa tipo polo - tela fria',
+    name: 'Camisa polo - tela fria',
     category: 'Hombre',
     categoryId: 'hombre',
     subcategory: 'Camisas',
@@ -1055,6 +1103,18 @@ export const PRODUCTS: Product[] = [
   {
     id: 'Camiseta-crop-1',
     name: 'Oversize crop',
+    category: 'Mujer',
+    categoryId: 'mujer',
+    subcategory: 'Camisetas',
+    price: 0,
+    sizes: ['S','M','L','XL'],
+    image: '/assets/camisetasm/c2.jpeg',
+    visualType: 'bermuda-cargo',
+    editionNote: 'Nuevo'
+  },
+  {
+    id: 'Camiseta-crop-2',
+    name: 'Oversize crop 2',
     category: 'Mujer',
     categoryId: 'mujer',
     subcategory: 'Camisetas',
